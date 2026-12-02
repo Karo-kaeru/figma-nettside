@@ -1,0 +1,94 @@
+body{
+    background-color: #74d8de;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    }
+
+
+nav div {
+    display: flex;
+    justify-content: space-evenly;
+     background-image: url(https://i.pinimg.com/1200x/74/d5/be/74d5be86b7d6cadef5cb234ff462060f.jpg);
+    color: #FDE8F1;
+    opacity:90% ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+      height: 110px ;
+    padding: 16px 0;
+    border-radius: 16px;
+   
+}
+
+
+nav a {
+    color: #e12885 ;
+    font-family: 'Courier New', Courier, monospace;
+    text-decoration: none;
+    justify-self: end;
+}
+
+nav a:hover{
+    color:  #137a7f;
+}
+
+nav img{
+    margin-left: 20px;
+}
+
+nav div{
+ display: flex;
+ flex: 1;
+ justify-content: space-evenly;
+ align-items: center;
+ text-decoration: none;
+}
+
+.ellipse-3{
+
+position: absolute;
+width: 230px;
+height: 230px;
+left: 31px;
+top: 24px;
+
+/* light light pink */
+background:  #74d8de;
+ background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 50%;
+
+}
+
+
+.ellipse-4 {
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    left: 45px;
+    top: 40px;
+
+    background-image: url("https://i.pinimg.com/736x/70/f9/f2/70f9f2c395aea2d1366a1a8da13981c9.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 50%;
+}
+    
+/* Rectangle 18 */
+.rectangle-18{
+position: absolute;
+width: 693px;
+height: 587px;
+left: 55px;
+top: 364px;
+
+background: #FFFFFF;
+border-radius: 30px;
+
+}
+
+

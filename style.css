@@ -1,0 +1,103 @@
+body{
+    background-color: #f5bccd;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    }
+
+
+ul{
+    display: flex;
+    justify-content: space-evenly;
+     background-image: url(https://i.pinimg.com/1200x/50/74/ae/5074ae488a57c377154a09d2ffa5b2de.jpg);
+    color: #FDE8F1;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 110px ;
+    padding: 16px 0;
+    border-radius: 16px;
+}
+
+ul li{
+
+ line-height: 100px;
+ position: relative;
+}
+ul li a {
+    color: #f567cd ;
+    font-family: 'Courier New', Courier, monospace;
+    text-decoration: none;
+     display: flex;
+    flex: 1;
+ justify-content: space-between;
+
+ align-items: center;
+ white-space: nowrap ;
+
+}
+
+ul li a:hover{
+    color:  #b0ccfc;
+}
+
+nav img{
+    margin-left: 20px;
+}
+
+
+.ellipse-3{
+
+position: absolute;
+width: 230px;
+height: 230px;
+left: 31px;
+top: 24px;
+
+/* light light pink */
+background:  #f5bccd;
+ background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 50%;
+
+}
+
+
+.ellipse-4 {
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    left: 45px;
+    top: 40px;
+
+    background-image: url("https://i.pinimg.com/736x/8c/57/65/8c5765968d3350543b2f8be92d20cc36.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 50%;
+}
+    
+/* Rectangle 18 */
+.rectangle-18{
+position: absolute;
+width: 693px;
+height: 587px;
+left: 55px;
+top: 364px;
+
+background: #FFFFFF;
+border-radius: 30px;
+
+}
+
+
+selecttor{
+cursor: url('https://no.pinterest.com/pin/1085156472694266103/'), pointer;
+}
+/* Pink Bow Tie - https://www.cursors-4u.com/cursor/pink-bow-tie-9 */
+* {
+  cursor: url('https://cdn.cursors-4u.net/previews/pink-bow-tie-fd73fd81-32.webp') 35 41, auto !important;
+}
+/* End www.Cursors-4U.com Code */
